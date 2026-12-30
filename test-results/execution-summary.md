@@ -7,17 +7,20 @@
 - **Testing Status:** Completed
 
 ## 2. Testing Scope
-The testing focused on product search, product details, shopping cart operations, login validation, registration validation, and checkout validation.
+The testing covered product search, product details, shopping cart operations, login validation, registration validation, and checkout validation.
 
 ## 3. Test Execution Results
-The results below are based on the actual execution of the test cases.
 
-| Test Case ID | Test Scenario | Status |
-|---|---|---|
-| TC-001 to TC-020 | Refer to the Excel test case document | Refer to Excel |
+| Metric | Result |
+|---|---:|
+| Total Test Cases | 20 |
+| Passed | 20 |
+| Failed | 0 |
+| Not Run | 0 |
+| Pass Rate | 100% |
 
 ## 4. Conclusion
-Manual testing was performed on the selected Toolshop functionalities. The observed results and execution statuses are documented in the ShopGuard test case Excel workbook.
+All 20 test cases were executed successfully. The application behaved as expected in the tested scenarios. No failed test cases were recorded.
 
 ## 5. Test Evidence
-Screenshots of important test scenarios and observed results are maintained in the project repository.
+The test case execution details and actual results are documented in the ShopGuard-Test-Cases.xlsx file.
