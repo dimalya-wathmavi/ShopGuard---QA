@@ -36,3 +36,33 @@ Manual functional testing will be performed using:
 
 ## Testing Status
 Testing is in progress.
+
+## Test Execution Summary
+
+Manual testing was conducted on the Practice Software Testing – Toolshop application.
+
+| Metric | Result |
+|---|---:|
+| Total Test Cases | 20 |
+| Passed | 20 |
+| Failed | 0 |
+| Not Run | 0 |
+| Pass Rate | 100% |
+
+## Testing Deliverables
+
+- Test Plan – `test-plan/test-plan.md`
+- Test Cases – `test-cases/ShopGuard-Test-Cases.xlsx`
+- Test Execution Summary – `test-results/execution-summary.md`
+- Test Evidence – `screenshots/`
+
+## Testing Tools
+
+- Practice Software Testing – Toolshop
+- Microsoft Excel
+- GitHub
+- Manual Testing
+
+## Conclusion
+
+The selected application functionalities were tested manually. All 20 executed test cases passed based on the expected results and observed behaviour.
